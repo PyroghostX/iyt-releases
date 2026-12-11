@@ -1,20 +1,20 @@
 {
   "hub": {
-    "version": "1.26.111",
-    "url": "https://github.com/PyroghostX/iyt-releases/releases/download/v1.26.111/hub_v4_1.26.111.bin",
-    "sha256": "240597578186fd60d1f414622042ffa2d1b81938bd67b002b3303095fa629149",
-    "notes": "Hub 1.26.111",
+    "version": "1.26.113",
+    "url": "https://github.com/PyroghostX/iyt-releases/releases/download/v1.26.113/hub_v4_1.26.113.bin",
+    "sha256": "96ae30bb3ce67012add2a6043beaa408ea20e357641d646e33604e9d9fef6cfc",
+    "notes": "Hub 1.26.113",
     "v4": {
-      "url": "https://github.com/PyroghostX/iyt-releases/releases/download/v1.26.111/hub_v4_1.26.111.bin",
-      "sha256": "240597578186fd60d1f414622042ffa2d1b81938bd67b002b3303095fa629149"
+      "url": "https://github.com/PyroghostX/iyt-releases/releases/download/v1.26.113/hub_v4_1.26.113.bin",
+      "sha256": "96ae30bb3ce67012add2a6043beaa408ea20e357641d646e33604e9d9fef6cfc"
     },
     "v3": {
-      "url": "https://github.com/PyroghostX/iyt-releases/releases/download/v1.26.111/hub_v3_1.26.111.bin",
-      "sha256": "8959d9b1bf1e12425d3584154ea604e847e575aed10038e72daacfbf58cd0e53"
+      "url": "https://github.com/PyroghostX/iyt-releases/releases/download/v1.26.113/hub_v3_1.26.113.bin",
+      "sha256": "d534a9971a483c39b8a61abbdcdcbf737c531d8e4bd9400831b7d5ed86fa9321"
     },
     "v5": {
-      "url": "https://github.com/PyroghostX/iyt-releases/releases/download/v1.26.111/hub_v5_1.26.111.bin",
-      "sha256": "bded42a4027080c702202480b709fdf9a306a073904738ce6d7bedb537c419ac"
+      "url": "https://github.com/PyroghostX/iyt-releases/releases/download/v1.26.113/hub_v5_1.26.113.bin",
+      "sha256": "6cd386effeefbb44b8b8852a47da48a52db318f3ade628152a5230c3e12c56af"
     }
   },
   "node": {
